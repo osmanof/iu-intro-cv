@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="4f1035fb-e67f-4d8f-8f31-f285c236d21e" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/homeworks/hw1-photolab/template/REPORT.md" beforeDir="false" afterPath="$PROJECT_DIR$/homeworks/hw1-photolab/template/REPORT.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/homeworks/hw1-photolab/template/photolab.py" beforeDir="false" afterPath="$PROJECT_DIR$/homeworks/hw1-photolab/template/photolab.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/homeworks/hw2-docscan/template/REPORT.md" beforeDir="false" afterPath="$PROJECT_DIR$/homeworks/hw2-docscan/template/REPORT.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/homeworks/hw2-docscan/template/data/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/homeworks/hw2-docscan/template/data/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/homeworks/hw2-docscan/template/docscan.py" beforeDir="false" afterPath="$PROJECT_DIR$/homeworks/hw2-docscan/template/docscan.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/homeworks/hw3-panorama-ar/template/REPORT.md" beforeDir="false" afterPath="$PROJECT_DIR$/homeworks/hw3-panorama-ar/template/REPORT.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/homeworks/hw3-panorama-ar/template/panorama.py" beforeDir="false" afterPath="$PROJECT_DIR$/homeworks/hw3-panorama-ar/template/panorama.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/homeworks/hw4-calib3d/template/REPORT.md" beforeDir="false" afterPath="$PROJECT_DIR$/homeworks/hw4-calib3d/template/REPORT.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/homeworks/hw4-calib3d/template/calib3d.py" beforeDir="false" afterPath="$PROJECT_DIR$/homeworks/hw4-calib3d/template/calib3d.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/homeworks/hw4-calib3d/template/data/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labs/lab11-calibration/lab11.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/labs/lab11-calibration/lab11.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labs/lab12-stereo/lab12.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/labs/lab12-stereo/lab12.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labs/lab13-motion/lab13.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/labs/lab13-motion/lab13.ipynb" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labs/lab14-tracking-retrieval/lab14.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/labs/lab14-tracking-retrieval/lab14.ipynb" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 1,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3IjZPsRRWv790CJWb0sCs1u6fKC" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.python tools/check_env.py.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "/Users/osman/Documents/Projects/cv-course/iu-intro-cv/homeworks",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "nodejs_package_manager_path": "yarn",
+    "settings.editor.selected.configurable": "preferences.lookFeel"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/homeworks" />
+      <recent name="$PROJECT_DIR$/homeworks/hw4-calib3d/template" />
+      <recent name="$PROJECT_DIR$/homeworks/hw2-docscan/template" />
+      <recent name="$PROJECT_DIR$/homeworks/hw3-panorama-ar/template" />
+      <recent name="$USER_HOME$/Desktop" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/labs/lab01-images/data" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="python tools/check_env.py" type="PythonConfigurationType" factoryName="Python" temporary="true">
+      <module name="cvcourse" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="tools/check_env.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.python tools/check_env.py" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-821f704e66d9-5bd6d13a2a75-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-262.9437.214" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="4f1035fb-e67f-4d8f-8f31-f285c236d21e" name="Changes" comment="" />
+      <created>1788279916547</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1788279916547</updated>
+      <workItem from="1788279917711" duration="7297000" />
+      <workItem from="1788876422793" duration="13255000" />
+      <workItem from="1789489985053" duration="4836000" />
+      <workItem from="1791057780854" duration="1930000" />
+      <workItem from="1791302334258" duration="8921000" />
+      <workItem from="1792096221052" duration="1020000" />
+      <workItem from="1792097258059" duration="40000" />
+      <workItem from="1792097316362" duration="70000" />
+      <workItem from="1793216930335" duration="1963000" />
+      <workItem from="1793304806331" duration="28000" />
+      <workItem from="1793824515720" duration="2886000" />
+      <workItem from="1794933978179" duration="4010000" />
+      <workItem from="1795723795396" duration="3309000" />
+      <workItem from="1796230549901" duration="7699000" />
+      <workItem from="1796629766017" duration="1096000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/iu_intro_cv$python_tools_check_env_py.coverage" NAME="python tools/check_env.py Coverage Results" MODIFIED="1788279939242" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
+  </component>
+</project>
